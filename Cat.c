@@ -4,7 +4,7 @@
 void main()
 {
     setlocale(LC_ALL, "RUS"); 
-    puts("Моя программа");
+    puts("Котик");
 
     
     puts("    /\\_____/\\");
@@ -16,4 +16,5 @@ void main()
     puts("(__(__)___(__)__)");
 
     getchar(); 
+    
 }
