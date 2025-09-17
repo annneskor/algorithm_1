@@ -4,8 +4,8 @@
 void main()
 {
     setlocale(LC_ALL, "RUS"); 
-    puts("Котик");
 
+    puts("Котик");
     
     puts("    /\\_____/\\");
     puts("   /  o   o  \\");
