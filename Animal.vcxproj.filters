@@ -18,8 +18,5 @@
     <ClCompile Include="Cat.c">
       <Filter>Исходные файлы</Filter>
     </ClCompile>
-    <ClCompile Include="Home.c">
-      <Filter>Исходные файлы</Filter>
-    </ClCompile>
   </ItemGroup>
 </Project>
